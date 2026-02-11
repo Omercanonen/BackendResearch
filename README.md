@@ -167,15 +167,10 @@ Trello kanban tahtasına örnek verilebilir.
 | Visual Studio        | VS, VS Code             | VS, VS Code, Rider, JetBrains       |
 
 `PM> dotnet --info`
-
 `.NET SDK:`
-
  `Version:           9.0.305 //.NET SDK versiyonu` 
- 
  `Commit:            3fc74f3529 // Commit hash'i`
- 
  `Workload version:  9.0.300-manifests.6fcb754b //Android, ios platform versiyonları`
- 
  `MSBuild version:   17.14.21+8929ca9e3 // projeleri derleyen sistem sürümü .csproj`
  
 
